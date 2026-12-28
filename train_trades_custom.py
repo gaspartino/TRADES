@@ -60,7 +60,7 @@ device = torch.device("cuda" if use_cuda else "cpu")
 kwargs = {'num_workers': 1, 'pin_memory': True} if use_cuda else {}
 
 ### BSTL
-if args.dataset == "bstl:
+if args.dataset == "bstl":
     path = kagglehub.dataset_download("andrevinic/bstl-dataset")
     
     print(path)
